@@ -1,0 +1,50 @@
+[
+  {
+    "query": "Qual o prazo de devolução?",
+    "confident": true,
+    "num_chunks": 3,
+    "documents": [
+      "POL-001",
+      "SLA-2024"
+    ],
+    "ready_for_claude": true
+  },
+  {
+    "query": "Posso devolver carga perigosa?",
+    "confident": true,
+    "num_chunks": 4,
+    "documents": [
+      "FAQ-Atendimento",
+      "PROC-042",
+      "PROC-042-v2",
+      "SLA-2024"
+    ],
+    "ready_for_claude": true
+  },
+  {
+    "query": "Qual o SLA do cliente Gold?",
+    "confident": true,
+    "num_chunks": 5,
+    "documents": [
+      "FAQ-Atendimento",
+      "SLA-2024"
+    ],
+    "ready_for_claude": true
+  },
+  {
+    "query": "Qual o multiplicador para o Sudeste?",
+    "confident": true,
+    "num_chunks": 1,
+    "documents": [
+      "FAQ-Atendimento"
+    ],
+    "ready_for_claude": false
+  },
+  {
+    "query": "Frete para 600kg para Manaus?",
+    "confident": false,
+    "num_chunks": 0,
+    "documents": [],
+    "ready_for_claude": false
+  }
+]

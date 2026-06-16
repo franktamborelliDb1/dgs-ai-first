@@ -1,0 +1,60 @@
+======================================================================
+RELATÓRIO DE TESTES — RAG PIPELINE NOVATECH
+======================================================================
+
+Total de queries testadas: 5
+Queries com confiança alta: 4
+Queries prontas para Claude: 3
+
+----------------------------------------------------------------------
+DETALHES POR QUERY
+----------------------------------------------------------------------
+
+[Query 1] Qual o prazo de devolução?
+  Confiança: ✓ Alta
+  Chunks: 3
+  Documentos: POL-001, SLA-2024
+  Qualidade: ✓ OK
+  Pronto para Claude: ✓ Sim
+
+[Query 2] Posso devolver carga perigosa?
+  Confiança: ✓ Alta
+  Chunks: 4
+  Documentos: FAQ-Atendimento, PROC-042, PROC-042-v2, SLA-2024
+  Qualidade: ✓ OK
+  Pronto para Claude: ✓ Sim
+
+[Query 3] Qual o SLA do cliente Gold?
+  Confiança: ✓ Alta
+  Chunks: 5
+  Documentos: FAQ-Atendimento, SLA-2024
+  Qualidade: ✓ OK
+  Pronto para Claude: ✓ Sim
+
+[Query 4] Qual o multiplicador para o Sudeste?
+  Confiança: ✓ Alta
+  Chunks: 1
+  Documentos: FAQ-Atendimento
+  Qualidade: ⚠ Issues
+  Pronto para Claude: ✗ Não
+
+[Query 5] Frete para 600kg para Manaus?
+  Confiança: ✗ Baixa
+  Chunks: 0
+  Documentos: Nenhum
+  Qualidade: ⚠ Issues
+  Pronto para Claude: ✗ Não
+
+----------------------------------------------------------------------
+PROBLEMAS IDENTIFICADOS
+----------------------------------------------------------------------
+  Query 4: Poucos chunks recuperados (< 3)
+  Query 4: Todos os chunks são do mesmo documento (sem diversidade)
+  Query 5: Poucos chunks recuperados (< 3)
+
+----------------------------------------------------------------------
+PROMPTS PARA CLAUDE
+----------------------------------------------------------------------
+
+Os prompts completos estão salvos em: rag_prompts_for_claude.md
+Abra esse arquivo e copie/cole o prompt desejado em uma conversa Claude.
