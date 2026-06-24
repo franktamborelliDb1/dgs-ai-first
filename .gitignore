@@ -38,3 +38,27 @@ Thumbs.db
 
 # Local vector DB/generated data
 rag-pipeline/chroma_db/
+
+# Node.js dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Logs
+*.log
+logs/
+
+# TypeScript compiled files
+*.js.map
+*.d.ts
+
+# Test coverage
+coverage/
+
+# OS and IDE temporary files
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.classpath
